@@ -10,7 +10,7 @@
 - 🎓 B.Tech Graduate in Computer Science Engineering (2026)
 - 💻 Aspiring **Java Developer**
 - 🌱 Currently learning **Spring Framework & Spring Boot**
-- 🚀 Skilled in developing Java Web Applications using **Servlets, JSP, JDBC, and PostgreSQL**
+- 🚀 Skilled in developing Java Web Applications using **Servlets, JSP, JDBC, PostgreSQL and Hibernate.**
 - 📚 Strong understanding of **Core Java, OOP, Collections, Exception Handling, Multithreading, Java 8**
 - 🔍 Interested in Backend Development and Software Engineering
 - 📫 Reach me at **vaishnavisudha73@gmail.com**
@@ -85,9 +85,7 @@ Social Media Analysis Framework for Citizen Reactions to Government Actions
 
 - Spring Framework
 - Spring Boot
-- Hibernate
-- REST APIs
-- Maven
+- Spring Ai
 
 ---
 
